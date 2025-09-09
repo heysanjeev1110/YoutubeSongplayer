@@ -1,0 +1,28 @@
+{
+  "name": "IST Time-Based Music Player",
+  "description": "Plays YouTube music based on India Standard Time with duration control and playlist selection.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": ["storage", "alarms", "tabs", "scripting"],
+  "host_permissions": ["https://www.youtube.com/*", "https://music.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "IST Music",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content-unmute.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
