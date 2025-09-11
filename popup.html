@@ -4,37 +4,98 @@
 <head>
   <title>Youtube Song Player</title>
   <style>
-    body { font-family: Arial, sans-serif; width: 300px; padding: 10px; }
-    h1 { font-size: 1.2em; }
-    label, select, input { margin: 5px 0; display: block; }
-    .section { margin-bottom: 10px; }
+    body {
+      font-family: Arial, sans-serif;
+      width: 300px;
+      padding: 10px;
+      min-height: 400px;
+      background: url('bgimage.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 0;
+      border-radius: 8px;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      font-size: 1.2em;
+      color: #fff;
+      text-shadow: 1px 1px 4px #222;
+    }
+    label, select, input {
+      margin: 5px 0;
+      display: block;
+      color: #fff;
+      text-shadow: 1px 1px 2px #222;
+    }
+    select, input[type="time"] {
+      background: rgba(255,255,255,0.8);
+      color: #222;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      padding: 2px 4px;
+    }
+    button {
+      margin: 2px 0;
+      border-radius: 4px;
+      border: none;
+      padding: 6px 12px;
+      background: #1976d2;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 1px 1px 4px #2222;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #1565c0;
+    }
+    .section {
+      margin-bottom: 10px;
+    }
+    #status {
+      color: #fff;
+      text-shadow: 1px 1px 2px #222;
+      min-height: 20px;
+      margin-top: 8px;
+    }
   </style>
 </head>
 <body>
-  <h1>Youtube Song Player</h1>
-  <div class="section">
-    <label for="startTime">Start Time (IST):</label>
-    <input type="time" id="startTime" value="04:00">
-    <label for="endTime">End Time (IST):</label>
-    <input type="time" id="endTime" value="08:00">
+  <div class="content">
+    <h1>Youtube Song Player</h1>
+    <div class="section">
+      <label for="startTime">Start Time (IST):</label>
+      <input type="time" id="startTime" value="04:00">
+      <label for="endTime">End Time (IST):</label>
+      <input type="time" id="endTime" value="08:00">
+    </div>
+    <div class="section">
+      <label for="category">Song Category:</label>
+      <select id="category">
+        <option value="spiritual">Spiritual</option>
+        <option value="kishore">Kishore</option>
+        <option value="rock">Rock</option>
+        <option value="romance">Hindi Romance</option>
+      </select>
+    </div>
+    <div class="section">
+      <button id="saveOverride">Save Override</button>
+      <button id="clearOverride">Clear Override</button>
+    </div>
+    <div class="section">
+      <button id="playButton">Play Song</button>
+    </div>
+    <div id="status"></div>
   </div>
-  <div class="section">
-    <label for="category">Song Category:</label>
-    <select id="category">
-      <option value="spiritual">Spiritual</option>
-      <option value="kishore">Kishore</option>
-      <option value="rock">Rock</option>
-      <option value="romance">Hindi Romance</option>
-    </select>
-  </div>
-  <div class="section">
-    <button id="saveOverride">Save Override</button>
-    <button id="clearOverride">Clear Override</button>
-  </div>
-  <div class="section">
-    <button id="playButton">Play Song</button>
-  </div>
-  <div id="status"></div>
   <script src="popup.js"></script>
 </body>
 </html>
