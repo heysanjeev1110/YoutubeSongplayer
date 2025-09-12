@@ -1,10 +1,11 @@
 const SETS = {
   spiritual: [
-    { name: "Spiritual #1", url: "https://www.youtube.com/watch?v=eTEiDoDZp4w" },
-    { name: "Spiritual #2", url: "https://www.youtube.com/watch?v=2KifUDUPJpM&list=RD2KifUDUPJpM&start_radio=1" },
-    { name: "Spiritual #3", url: "https://www.youtube.com/watch?v=tBgNpc39FJk&list=RDtBgNpc39FJk&start_radio=1" },
-    { name: "Spiritual #4", url: "https://www.youtube.com/watch?v=mY1CWAo8GOo&list=RDmY1CWAo8GOo&start_radio=1" },
-    { name: "Spiritual #5", url: "https://www.youtube.com/watch?v=X9W_vZTdmT4&list=RDX9W_vZTdmT4&start_radio=1" }
+    { name: "Spiritual #1", url: "https://www.youtube.com/watch?v=R9s2n3a3V9M&list=RDR9s2n3a3V9M&start_radio=1" },
+    { name: "Spiritual #2", url: "https://www.youtube.com/watch?v=Qt2LXuzFKko&list=RDQt2LXuzFKko&start_radio=1" },
+    { name: "Spiritual #3", url: "https://www.youtube.com/watch?v=eTEiDoDZp4w" },
+    { name: "Spiritual #4", url: "https://www.youtube.com/watch?v=tBgNpc39FJk&list=RDtBgNpc39FJk&start_radio=1" },
+    { name: "Spiritual #5", url: "https://www.youtube.com/watch?v=mY1CWAo8GOo&list=RDmY1CWAo8GOo&start_radio=1" },
+    { name: "Spiritual #", url: "https://www.youtube.com/watch?v=X9W_vZTdmT4&list=RDX9W_vZTdmT4&start_radio=1" }
   ],
   kishore: [
     { name: "Kishore #1", url: "https://www.youtube.com/watch?v=c_my5B15ENU&list=RDc_my5B15ENU&start_radio=1" },
